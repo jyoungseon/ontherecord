@@ -8,6 +8,10 @@
 <title>Youngseon Jung | Portfolio</title>
 <meta name="description" content="Youngseon Jung — Journalism Portfolio">
 
+<!-- Korean font: Pretendard -->
+<link rel="stylesheet" as="style" crossorigin
+href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+
 <style>
 * {
   margin: 0;
@@ -22,22 +26,17 @@ body {
   min-height: 100vh;
 }
 
-.container {
-  width: min(760px, calc(100% - 40px));
-  margin: 0 auto;
-}
-
-header,
-footer {
-  display: none;
-}
-
 main {
   min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
+}
+
+.container {
+  width: min(760px, calc(100% - 40px));
+  margin: 0 auto;
 }
 
 .content {
@@ -75,6 +74,13 @@ h1 {
   letter-spacing: .08em;
 }
 
+.choose-korean {
+  margin-top: 8px;
+  font-family: "Pretendard", sans-serif;
+  font-size: 12px;
+  letter-spacing: -.02em;
+}
+
 .language-options {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -103,12 +109,17 @@ h1 {
   transform: translateY(-5px);
 }
 
-
 .language-name {
-  font-family: Arial, "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 30px;
-  font-weight: 500;
-  letter-spacing: -0.04em;
+  font-weight: 400;
+}
+
+.korean-name {
+  font-family: "Pretendard", sans-serif;
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -.055em;
 }
 
 .language-detail {
@@ -155,7 +166,7 @@ h1 {
 
     <div class="choose">
       CHOOSE YOUR LANGUAGE
-      <p style="margin-top:8px; font-size:11px;">
+      <p class="choose-korean">
         포트폴리오 언어를 선택해 주세요.
       </p>
     </div>
@@ -163,7 +174,7 @@ h1 {
     <div class="language-options">
 
       <a href="./ko.html" class="language-card">
-        <span class="language-name">한국어</span>
+        <span class="language-name korean-name">한국어</span>
         <span class="language-detail">
           국문 포트폴리오 →
         </span>
