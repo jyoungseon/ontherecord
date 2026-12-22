@@ -1414,7 +1414,7 @@
     "url": "https://www.koreaherald.com/article/10951658",
     "date": "2026-11-29",
     "category": "Business",
-    "co,tent": "Check reference requirements: Currency formatting guidelines apply for title amounts. Avoid abbreviations in the text where possible."
+    "content": "Check reference requirements: Currency formatting guidelines apply for title amounts. Avoid abbreviations in the text where possible."
   },
   {
     "id": 175,
@@ -1661,7 +1661,7 @@
     "title": "Shinsegae Gangnam branch tops W4tr in annual sales",
     "url": "https://www.koreaherald.com/article/10972900",
     "date": "2026-12-17",
-    "category": "Consumer",
+    "category": "Business",
     "content": "Check reference requirements: Currency formatting guidelines apply for title amounts. Avoid abbreviations in the text where possible."
   },
   {
@@ -1669,7 +1669,7 @@
     "title": "Paris Baguette takes its Christmas cakes global from Times Square to Singapore",
     "url": "https://www.koreaherald.com/article/10972524",
     "date": "2026-12-17",
-    "category": "Business",
+    "category": "Consumer",
     "content": "Check reference requirements: Currency formatting guidelines apply for title amounts. Avoid abbreviations in the text where possible."
   },
 {
@@ -1721,10 +1721,10 @@
      "content": "Social media research and verification for a story on British band HMLTD’s mix-up with Korean pizza chain Pizza School.",
   "featured": true,
   "image": "images/hmltd.png",
-  "showInArticles": false,
+  "showInArticles": false
 },
 {
-    "id": 212,
+    "id": 213,
     "title": "AmCham Korea unveils 2027 board led by Apple Korea chief",
     "url": "https://www.koreaherald.com/article/10977192",
     "date": "2026-12-22",
