@@ -6,9 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Youngseon Jung | Portfolio</title>
-<meta name="description" content="Youngseon Jung — Journalism Portfolio">
 
-<style>
 * {
   margin: 0;
   padding: 0;
@@ -16,117 +14,124 @@
 }
 
 body {
-  background: #f5f3ef;
-  color: #151515;
+  background: #171717;
+  color: #f5f3ef;
   font-family: Arial, Helvetica, sans-serif;
   min-height: 100vh;
 }
 
 .container {
-  width: min(1100px, calc(100% - 48px));
+  width: min(760px, calc(100% - 40px));
   margin: 0 auto;
 }
 
 header {
-  padding: 28px 0;
-  border-bottom: 1px solid #d8d5cf;
-}
-
-.logo {
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: .03em;
+  display: none;
 }
 
 main {
-  min-height: calc(100vh - 85px);
+  min-height: 100vh;
   display: flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .content {
   width: 100%;
-  padding: 80px 0;
+  padding: 55px 0;
 }
 
 .kicker {
-  color: #b52a2a;
+  color: #d96b6b;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: .15em;
-  text-transform: uppercase;
-  margin-bottom: 28px;
+  letter-spacing: .18em;
+  margin-bottom: 25px;
 }
 
 h1 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(65px, 10vw, 120px);
+  font-size: clamp(38px, 7vw, 65px);
   font-weight: 400;
-  line-height: .95;
-  letter-spacing: -.06em;
+  letter-spacing: -.045em;
 }
 
 .description {
-  margin-top: 28px;
-  color: #666;
+  margin-top: 20px;
+  color: #aaa;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 20px;
+  font-size: 17px;
 }
 
 .choose {
-  margin-top: 85px;
-  margin-bottom: 20px;
-  color: #777;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+  margin-top: 65px;
+  margin-bottom: 22px;
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: .08em;
 }
 
 .language-options {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 16px;
-  max-width: 650px;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 .language-card {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   justify-content: space-between;
-  min-height: 155px;
+  min-height: 180px;
   padding: 25px;
-  background: #151515;
-  color: #fff;
+  background: #f5f3ef;
+  color: #171717;
   text-decoration: none;
-  transition: background .25s, transform .25s;
+  text-align: left;
+  transition: .25s;
 }
 
 .language-card:hover {
-  background: #b52a2a;
-  transform: translateY(-4px);
+  background: #d96b6b;
+  color: white;
+  transform: translateY(-5px);
 }
 
 .language-name {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 32px;
+  font-size: 30px;
 }
 
 .language-detail {
-  color: #aaa;
   font-size: 11px;
+  color: #777;
+}
+
+.language-card:hover .language-detail {
+  color: white;
 }
 
 footer {
-  padding: 20px 0;
-  border-top: 1px solid #d8d5cf;
-  color: #777;
-  font-size: 10px;
+  display: none;
 }
 
 @media(max-width:600px) {
   .language-options {
     grid-template-columns: 1fr;
+  }
+
+  .language-card {
+    min-height: 125px;
+  }
+
+  .choose {
+    margin-top: 45px;
+  }
+}
+
   }
 
   .language-card {
