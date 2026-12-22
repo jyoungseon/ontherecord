@@ -1,15 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Youngseon Jung | Journalist</title>
-<meta name="description" content="Youngseon Jung — Journalist Portfolio">
+<title>정영선 | 기자 포트폴리오</title>
+<meta name="description" content="정영선 — 기자 포트폴리오">
+
+<link rel="stylesheet" as="style" crossorigin
+href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:#f5f3ef;color:#151515;line-height:1.6}
+body{font-family:"Pretendard",Arial,sans-serif;background:#f5f3ef;color:#151515;line-height:1.6}
 a{color:inherit;text-decoration:none}
 button,input{font:inherit}
 :root{--black:#111;--paper:#f5f3ef;--white:#fff;--gray:#777;--light-gray:#d8d5cf;--red:#b52a2a;--max-width:1240px}
@@ -43,7 +49,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(245,243,239,.95);backdr
 .featured-image{width:100%;aspect-ratio:4/3;overflow:hidden;background:#292929;margin-bottom:22px}
 .featured-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
 .featured-card:hover .featured-image img{transform:scale(1.03)}
-.featured-number{margin-bottom:10px;color:#777;font-family:Georgia,"Times New Roman",serif;font-size:13px}
+.featured-number{margin-bottom:10px;color:#777;font-family:"Pretendard",Arial,sans-serif;font-size:13px}
 .featured-meta{margin-bottom:10px;color:#999;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .featured-title{color:#fff;font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;line-height:1.2;letter-spacing:-.025em}
 .featured-description{margin-top:12px;color:#999;font-size:13px}
@@ -51,7 +57,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(245,243,239,.95);backdr
 .featured-link:hover{color:#fff}
 
 .about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:100px;margin-top:70px}
-.about-text{font-family:Georgia,"Times New Roman",serif;font-size:clamp(25px,3vw,39px);line-height:1.25;letter-spacing:-.025em}
+.about-text{font-family:"Pretendard",Arial,sans-serif;font-size:clamp(23px,2.4vw,32px);font-weight:500;line-height:1.5;letter-spacing:-.045em;word-break:keep-all;overflow-wrap:break-word}
 .about-side{border-top:1px solid var(--black);padding-top:18px}
 .about-side p{max-width:600px;color:#444;font-size:15px}
 .about-side p+p{margin-top:18px}
@@ -80,7 +86,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(245,243,239,.95);backdr
 .articles-list{margin-top:45px;border-top:1px solid var(--black)}
 .article-card{display:grid;grid-template-columns:60px 1fr 170px;gap:30px;padding:30px 0;border-bottom:1px solid var(--light-gray);transition:padding .2s}
 .article-card:hover{padding-left:8px;padding-right:8px}
-.article-number{color:#999;font-family:Georgia,"Times New Roman",serif;font-size:18px}
+.article-number{color:#999;font-family:"Pretendard",Arial,sans-serif;font-size:18px}
 .article-category{margin-bottom:7px;color:var(--red);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .article-title{font-family:Georgia,"Times New Roman",serif;font-size:27px;font-weight:400;line-height:1.15;letter-spacing:-.025em}
 .article-description{max-width:750px;margin-top:10px;color:#666;font-size:14px}
@@ -94,7 +100,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(245,243,239,.95);backdr
 .page-btn{min-width:38px;height:38px;padding:0 10px;background:transparent;border:1px solid #bbb;cursor:pointer;font-size:11px}
 .page-btn:hover,.page-btn.active{background:var(--black);color:#fff;border-color:var(--black)}
 .page-btn:disabled{opacity:.3;cursor:default}
-.loading,.no-results{padding:70px 0;color:var(--gray);font-family:Georgia,"Times New Roman",serif;font-size:20px;text-align:center}
+.loading,.no-results{padding:70px 0;color:var(--gray);font-family:"Pretendard",Arial,sans-serif;font-size:20px;text-align:center}
 .no-results{display:none}
 
 .contact-section{padding-top:62px;padding-bottom:112px}
@@ -141,6 +147,7 @@ section{padding:75px 0}
 <ul class="nav-links">
 <li><a href="#selected-works">Selected Works</a></li>
 <li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
 <li><a href="#experience">Experience</a></li>
 <li><a href="#articles">Articles</a></li>
 <li><a href="#contact">Contact</a></li>
@@ -243,49 +250,31 @@ id="featuredGrid">
 About me
 </h2>
 
-
 <div class="about-grid">
-
 
 <div class="about-text">
 
-I am interested in journalism that does more than deliver facts — journalism that helps readers understand the context behind them.
+사실을 전달하는 데 그치지 않고, 그 이면의 맥락을 짚어 독자가 세상을 더 깊이 이해하도록 돕는 저널리즘을 지향합니다.
 
 </div>
-
 
 <div class="about-side">
 
 <p>
-I studied History and Sociology at Ewha Womans University and developed an interest in international affairs through my studies and experiences abroad.
+이화여자대학교에서 사학과 사회학을 전공하며 사회와 사람을 이해하는 시각을 길렀습니다. 교환학생과 해외 연수 등 다양한 경험을 통해 국제 이슈에도 관심을 넓혀 왔습니다.
 </p>
 
 <p>
-My reporting interests include Korea's relationship with the world, business and economy, society, culture and issues that require careful research and explanation.
+한국과 세계의 관계를 비롯해 경제·산업, 사회·문화 등 우리 삶과 맞닿은 이슈를 취재하고, 충분한 조사와 설명을 바탕으로 사건의 맥락을 전달하는 데 관심이 있습니다.
 </p>
-
 
 <div class="interests">
 
-<span class="interest">
-Korea & Global Affairs
-</span>
-
-<span class="interest">
-Business & Economy
-</span>
-
-<span class="interest">
-Society & Culture
-</span>
-
-<span class="interest">
-International Reporting
-</span>
-
-<span class="interest">
-Research & Translation
-</span>
+<span class="interest">국제·외교</span>
+<span class="interest">경제·산업</span>
+<span class="interest">사회·문화</span>
+<span class="interest">취재·보도</span>
+<span class="interest">자료 조사·번역</span>
 
 </div>
 
@@ -296,8 +285,6 @@ Research & Translation
 </div>
 
 </section>
-
-
 
 <!-- EDUCATION -->
 
@@ -313,9 +300,7 @@ Research & Translation
 Education
 </h2>
 
-
 <div class="education-list">
-
 
 <div class="education-item">
 
@@ -337,8 +322,6 @@ History & Sociology
 
 </div>
 
-
-
 <div class="education-item">
 
 <div class="education-date">
@@ -352,14 +335,12 @@ The University of British Columbia
 </div>
 
 <div class="education-detail">
-Exchange Student · International Law Club · Human Rights, Refugees & Territorial Disputes
+교환학생 · 국제법학회 활동 · 인권, 난민 및 영토 분쟁 관련 논의
 </div>
 
 </div>
 
 </div>
-
-
 
 <div class="education-item">
 
@@ -381,14 +362,11 @@ Language Training & International Project
 
 </div>
 
-
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- EXPERIENCE -->
 
@@ -404,9 +382,7 @@ Language Training & International Project
 Experience
 </h2>
 
-
 <div class="experience-list">
-
 
 <div class="experience-item">
 
@@ -425,14 +401,12 @@ The University of Edinburgh
 </div>
 
 <div class="experience-description">
-Worked as the leader of a five-person team on a bilingual project about mobility rights and accessibility. Conducted interviews and produced a short video in Korean and English.
+5인 팀의 리더로 이동권과 접근성을 주제로 한 프로젝트를 진행했습니다. 관련 인터뷰를 수행하고 한국어와 영어로 영상을 제작했습니다. 프로젝트 결과물로 경기도미래세대재단 대표이사장상을 수상했습니다.
 </div>
 
 </div>
 
 </div>
-
-
 
 <div class="experience-item">
 
@@ -451,14 +425,12 @@ CNN
 </div>
 
 <div class="experience-description">
-Monitored Korean and international news, prepared English news summaries, conducted research and supported reporting related to Korea for international audiences.
+한국 및 국제 뉴스를 모니터링하고 영문 뉴스 요약과 자료 조사를 수행했습니다. 한국 관련 이슈를 해외 독자에게 전달하기 위한 취재 업무를 지원했습니다.
 </div>
 
 </div>
 
 </div>
-
-
 
 <div class="experience-item">
 
@@ -477,14 +449,12 @@ Supreme Prosecutors' Office of Korea
 </div>
 
 <div class="experience-description">
-Covered and researched legal and social issues through a reporter program.
+법률 및 사회 분야의 주요 이슈를 취재하고 관련 자료를 조사해 콘텐츠를 작성했습니다.
 </div>
 
 </div>
 
 </div>
-
-
 
 <div class="experience-item">
 
@@ -503,14 +473,12 @@ Ewha Womans University
 </div>
 
 <div class="experience-description">
-Reported on university and student-related issues and produced written content.
+대학 및 학생 관련 이슈를 취재하고 관련 콘텐츠를 기획·작성했습니다.
 </div>
 
 </div>
 
 </div>
-
-
 
 <div class="experience-item">
 
@@ -529,21 +497,18 @@ Media & Fact-Checking Activities
 </div>
 
 <div class="experience-description">
-Conducted interviews and research on fact-checking topics and produced media content.
+팩트체크 관련 주제를 조사하고 인터뷰를 진행했으며, 미디어 콘텐츠를 제작했습니다.
 </div>
 
 </div>
 
 </div>
-
 
 </div>
 
 </div>
 
 </section>
-
-
 
 <!-- ARTICLES -->
 
